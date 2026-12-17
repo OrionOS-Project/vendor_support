@@ -172,25 +172,25 @@ public class ProperSeekBarPreference extends Preference implements Slider.OnChan
 
         // Set up slider color
         mSlider.setTrackActiveTintList(getContext().getColorStateList(
-                com.android.settingslib.widget.preference.slider.R.color
+                com.android.settingslib.widget.theme.R.color
                 .settingslib_expressive_color_slider_track_active));
         mSlider.setTrackInactiveTintList(getContext().getColorStateList(
-                com.android.settingslib.widget.preference.slider.R.color
+                com.android.settingslib.widget.theme.R.color
                 .settingslib_expressive_color_slider_track_inactive));
         mSlider.setThumbStrokeColor(getContext().getColorStateList(
-                com.android.settingslib.widget.preference.slider.R.color
+                com.android.settingslib.widget.theme.R.color
                 .settingslib_expressive_color_slider_thumb));
         mSlider.setThumbTintList(getContext().getColorStateList(
-                com.android.settingslib.widget.preference.slider.R.color
+                com.android.settingslib.widget.theme.R.color
                 .settingslib_expressive_color_slider_thumb));
         mSlider.setHaloTintList(getContext().getColorStateList(
-                com.android.settingslib.widget.preference.slider.R.color
+                com.android.settingslib.widget.theme.R.color
                 .settingslib_expressive_color_slider_halo));
         mSlider.setTickActiveTintList(getContext().getColorStateList(
-                com.android.settingslib.widget.preference.slider.R.color
+                com.android.settingslib.widget.theme.R.color
                 .settingslib_expressive_color_slider_track_active));
         mSlider.setTickInactiveTintList(getContext().getColorStateList(
-                com.android.settingslib.widget.preference.slider.R.color
+                com.android.settingslib.widget.theme.R.color
                 .settingslib_expressive_color_slider_track_inactive));
 
         // Set up slider size
